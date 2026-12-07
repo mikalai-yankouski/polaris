@@ -35,7 +35,7 @@ gem "caxlsx"
 gem "faraday"
 
 # Russian locales for Rails [https://github.com/svenfuchs/rails-i18n]
-gem "rails-i18n", "~> 8.0"
+gem "rails-i18n", "~> 8.1"
 
 # Windows does not include zoneinfo files, so bundle the tzinfo-data gem
 gem "tzinfo-data", platforms: %i[ windows jruby ]
